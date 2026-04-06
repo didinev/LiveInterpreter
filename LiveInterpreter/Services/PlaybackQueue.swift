@@ -32,9 +32,6 @@ final class PlaybackQueue: PlaybackQueueProtocol {
         
         let utterance = AVSpeechUtterance(string: text)
         utterance.voice = AVSpeechSynthesisVoice(language: language)
-        utterance.rate = AVSpeechUtteranceDefaultSpeechRate
-        utterance.preUtteranceDelay = 0.1
-        utterance.postUtteranceDelay = 0.1
         
         synthesizer.speak(utterance)
     }

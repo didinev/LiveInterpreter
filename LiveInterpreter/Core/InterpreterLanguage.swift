@@ -7,7 +7,7 @@
 
 import Foundation
 
-enum InterpreterLanguage: String, CaseIterable {
+enum InterpreterLanguage: String {
     case german = "de"
     case english = "en"
     
